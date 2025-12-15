@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Др. Џамбазовски</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/menu-stylesheet.css">
+  <link rel="stylesheet" href="../css/service-page-stylesheet.css">
+  <script src="../scripts/java-script.js"></script>
+</head>
+<body>
+<div class="top-bar">
+  <div class="top-left">
+    <a href="https://maps.app.goo.gl/HeAh29Rckaae4thr6" target="_blank"><i class="fas fa-map-marker-alt"></i> Анкарска 23, Скопје</a>
+    <a href="https://maps.app.goo.gl/LCgekm29ifrquJUC9" target="_blank"><i class="fas fa-map-marker-alt"></i> Бул. Гоце Делчев 56, Прилеп</a>
+  </div>
+  <div class="top-right">
+    <a href="https://www.instagram.com/dr.dzambazovski/#" target="_blank"><i class="fab fa-instagram"></i>dr.dzambazovski</a>
+    <a href="https://www.facebook.com/profile.php?id=100084853701404" target="_blank"><i class="fab fa-facebook-f"></i> PZU Dr. Dzambazovski</a>
+  </div>
+</div>
+
+<nav id="navbar">
+  <div class="logo">
+    <a href="../index.html"><img src="../images/Logo-01.jpg" alt="Др. Џамбазовски" /></a>
+  </div>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <div id="menu" class="menu">
+    <div class="menu-item"><a href="../about.html">За нас</a></div>
+
+    <div class="menu-item" onclick="toggleDropdown(this)">
+      <a href="#">Протетика ▼</a>
+      <div class="dropdown">
+        <a href="most-bez-krajni-zabi.html">Мост без крајни заби</a>
+        <a href="koronki-i-mostovi.html">Коронки и мостови</a>
+        <a href="protezi.html">Протези</a>
+      </div>
+    </div>
+    <div class="menu-item" onclick="toggleDropdown(this)">
+      <a href="#">Естетска стоматологија ▼</a>
+      <div class="dropdown">
+        <a href="porcelanski-laminati.html">Порцелански ламинти</a>
+        <a href="kompozitni-laminati.html">Композитни ламинти</a>
+        <a href="beleenje.html">Белеење</a>
+      </div>
+    </div>
+    <div class="menu-item" onclick="toggleDropdown(this)">
+      <a href="#">Орална хирургија ▼</a>
+      <div class="dropdown">
+        <a href="implanti.html">Импланти</a>
+        <a href="ekstrakcija-na-koreni-i-zabi.html">Екстракција на корени и заби</a>
+      </div>
+    </div>
+    <div class="menu-item" onclick="toggleDropdown(this)">
+      <a href="#">Општа стоматологија ▼</a>
+      <div class="dropdown">
+        <a href="kompozitni-restavracii.html">Композитни реставрации</a>
+        <a href="parodontalni-tretmani.html">Пародонтален третман</a>
+        <a href="tretman-na-korenoviot-kanal.html">Третман на кореновиот канал</a>
+      </div>
+    </div>
+    <div class="menu-item" onclick="toggleDropdown(this)">
+      <a href="#">Ортодонција ▼</a>
+      <div class="dropdown">
+        <a href="alajneri.html">Алајнери</a>
+      </div>
+    </div>
+
+    <div class="menu-item"><a href="../gallery.html">Галерија</a></div>
+    <div class="menu-item"><a href="../contact.html">Контакт</a></div>
+
+  </div>
+</nav>
+
+<div id="about">
+
+  <h1 class="about-naslov">Композитни реставрации</h1>
+
+  <div class="content">
+
+    <div class="content-image">
+      <img src="../images/plomba.jpg" class="image">
+    </div>
+
+
+    <div class="content-text">
+
+      <h1>Композитни реставрации</h1>
+
+      <div class="text">
+        Композитните реставрации се современ метод за
+        поправање на оштетени или расипани заби користејќи спецјални материјали.
+        Тие се слични по боја и текстура на природниот заб, што ги прави естетски прифатливи и скоро
+        невидливи. Овој вид на реставрација се користи за поправка на кариеси, мали пукнатини или оштетувања,
+        како и за подобрување на обликот и бојата на забите. Постапката е брза, безболна и најчесто не
+        бара брусење на големи делови од забот.
+        Композитните материјали овозможуваат трајност и отпорност при нормално секојдневно користење.
+      </div>
+      <button class="call-now" onclick="makeCall()">
+        <a>Закажете бесплатна консултација</a>
+      </button>
+    </div>
+  </div>
+
+
+</div>
+</body>
+</html>
